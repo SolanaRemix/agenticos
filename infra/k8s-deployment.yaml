@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: agenticos-backend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: agenticos-backend
+  template:
+    metadata:
+      labels:
+        app: agenticos-backend
+    spec:
+      containers:
+        - name: backend
+          image: agenticos/backend:latest
+          ports:
+            - containerPort: 3000
+          resources:
+            limits:
+              cpu: "1"
+              memory: "1Gi"
