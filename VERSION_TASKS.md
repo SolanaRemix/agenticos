@@ -1,16 +1,16 @@
-# AgenticOS Version 5.0.0 Task Plan
+# AgenticOS Version 6.0.0 Task Plan
 
 Generated: 2026-06-12
 
 ## Release notes summary
 
 ### Changed
-- Bumped project version to `5.0.0` across metadata and manifests.
+- Bumped project version to `6.0.0` across metadata and manifests.
 
 ## Task Categories
 
 ### General Tasks
-- [ ] Bumped project version to `5.0.0` across metadata and manifests.
+- [ ] Bumped project version to `6.0.0` across metadata and manifests.
 
 ## Automation Pipeline
 

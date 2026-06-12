@@ -1,4 +1,4 @@
-# Enterprise AI Markdown Template v5.0.0
+# Enterprise AI Markdown Template v6.0.0
 
 > Modern, enterprise-ready AI documentation format with clear hierarchy, emoji signals, and developer-friendly code sections.
 
@@ -168,4 +168,4 @@ flowchart TD
 
 ### 10.2 Version history
 
-- **v5.0.0** – Enterprise AI Markdown Template with structured sections, safety coverage, and API integration guidance
+- **v6.0.0** – Enterprise AI Markdown Template with structured sections, safety coverage, and API integration guidance

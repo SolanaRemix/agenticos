@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Simple release manager: bump versions, run tests, commit, and tag.
 
-Usage: python scripts/release_manager.py --version 5.0.0
+Usage: python scripts/release_manager.py --version 6.0.0
 
 This script updates a fixed set of project files, runs the test harness,
 and if tests pass, commits and tags the release locally.
