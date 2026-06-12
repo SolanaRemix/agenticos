@@ -1,6 +1,6 @@
 AGENTICOS_MANIFEST = {
     "name": "AgenticOS",
-    "version": "5.0.0",
+    "version": "6.0.0",
     "description": "Complete Claude Logic Clone - PWA Implementation",
     "architecture": {
         "base_model_family": "Claude-Transformer",

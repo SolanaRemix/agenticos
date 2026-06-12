@@ -1,0 +1,29 @@
+{
+  "project": "agenticos-enterprise",
+  "services": [
+    {
+      "name": "backend",
+      "type": "node",
+      "path": "backend"
+    },
+    {
+      "name": "frontend",
+      "type": "static",
+      "path": "frontend"
+    },
+    {
+      "name": "postgres",
+      "type": "postgres"
+    }
+  ],
+  "builds": [
+    {
+      "service": "backend",
+      "cmd": "npm install && npm run build"
+    },
+    {
+      "service": "frontend",
+      "cmd": "npm install && npm run build"
+    }
+  ]
+}
