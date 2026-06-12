@@ -1,0 +1,10 @@
+[project]
+name = "agenticos"
+version = "5.0.0"
+description = "AgenticOS Claude-inspired architecture clone"
+authors = ["AgenticOS Team <team@agenticos.app>"]
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.dependencies]
+torch = "^2.0"
